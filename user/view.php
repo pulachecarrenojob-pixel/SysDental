@@ -172,7 +172,7 @@ if(!$_SESSION['ADMIN_ROLE']=='Administrator'){
   <div  id="results" style="width: 990px; height: 500px;display: none;">
     <div id="map_canvas" style="width: 80%; height: 100%; float: left;"></div>
   </div> 
-  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDTanm_xZQi4_RHeCAxerOqXN96NUwrbZU&libraries=places"> </script>
+  <script src="https://maps.googleapis.com/maps/api/js?key=dentalApituapi&libraries=places"> </script>
 
 <!-- <script type="text/javascript" src="http://maps.google.com/maps/api/js?sensor=false&key=AIzaSyDTanm_xZQi4_RHeCAxerOqXN96NUwrbZU"></script>  -->
 <script type="text/javascript">
